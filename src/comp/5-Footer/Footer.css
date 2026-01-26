@@ -1,0 +1,29 @@
+footer div ul.flex{
+    justify-content: space-between;
+    padding: 0 3rem 0 3rem;
+}
+
+footer div ul.flex a{
+    color: var(--title_secondary); 
+    font-weight: 450;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+footer div ul.flex a:hover{
+    color: var(--blue); 
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: 'Courier New', Courier, monospace;
+}
+footer div p{
+    color:#92929283;
+; 
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: 'Courier New', Courier, monospace;
+}
+@media(max-width:750px){
+    footer.flex{
+        flex-direction: column;
+    }
+}

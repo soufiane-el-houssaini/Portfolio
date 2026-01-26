@@ -1,0 +1,60 @@
+section.hero{
+    gap: 10px;
+}
+section.hero .art1{
+    flex-grow: 1;
+}
+.profile img{
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    border: 1px solid blanchedalmond;
+    padding: 1px;
+}
+section.hero span{
+    color: blue;
+    width: 300px;
+    height: 300px;
+}
+
+section.hero .titre{
+    font-size: 35px;
+    margin-bottom: 13px;
+    margin-top: 13px;
+    color: var(--title_primary);
+    font-family: 'Courier New', Courier, monospace;
+
+
+}
+
+section.hero .description{
+    font-size: 16px;
+    margin-bottom: 20px;
+    margin-top: 13px;
+    color: var(--title_secondary);
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 23px;
+
+}
+section.hero .link{
+    gap: 15px;
+    font-size: 25px;
+    color: var(--icons);
+
+}
+
+.icon:hover {
+    color: var(--icons_hover);
+    transform: scale(1.2);
+
+
+
+}
+
+@media(max-width:600px){
+
+    article .animation{
+        display: none;
+    }
+
+}

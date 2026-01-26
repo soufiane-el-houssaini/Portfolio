@@ -1,0 +1,106 @@
+section.contact h1{
+  color: var(--title_primary);
+  font-size: 2rem;
+  padding-bottom: 1rem;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+section.contact span{
+  margin-right: 1rem;
+
+}
+
+section.contact p{
+  color: var(--title_secondary);
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  line-height: 20px;
+  font-family: 'Courier New', Courier, monospace;
+}
+section.contact #email ,section.contact #message {
+  padding: 1rem;
+  all:unset;
+  background-color: rgb(74, 65, 65);
+  padding: 10px;
+  border-radius: 7px;
+  border: solid 1.5px rgb(94, 83, 83);
+}
+
+section.contact .form label{
+  color: var(--title_secondary);
+  font-size: 0.9rem;
+  padding: 13px;
+}
+
+section.contact .form div{
+  margin-bottom: 1rem;
+  font-family: 'Courier New', Courier, monospace;
+
+}
+
+section.contact .form div.area{
+    align-items: center;
+    resize: both;
+}
+
+section.contact #message:focus, section.contact #message:hover  {
+  border: solid 1px rgb(81, 243, 56);
+  transition: 0.4s;
+}
+section.contact #email:hover, section.contact #email:focus {
+  border: solid 1px rgb(81, 243, 56);
+  transition: 0.4s;
+}
+section.contact #email,section.contact #message {
+    background-color: var(--input);
+    /* color:var(--input); */
+}
+
+
+
+section.contact button{
+    background: #272730;
+    padding: 10px 20px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    width: 150px;
+    text-align: center;
+    opacity: 0.7;
+    
+}
+section.contact button.hover{
+    scale: 0.9;
+
+}
+
+
+@media(max-width:600px){
+    section.contact .form div{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        align-items: center;
+    }
+    section.contact .animation{
+        display: none;
+    }
+    section.contact div.flex{
+    justify-content: center;
+}
+}
+button:disabled{
+    opacity:0.3 ;
+    cursor: not-allowed;
+}
+.contact .flex{
+  justify-content: space-between;
+}
+.row_tr td{
+  padding: 20px;
+}
+.animation{
+  margin-top: -70px;
+  margin-bottom: -30px;
+}

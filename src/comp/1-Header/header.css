@@ -1,0 +1,154 @@
+nav ul.flex{
+    gap: 20px;
+}
+nav ul.flex li a{
+    color: var(--title_secondary);
+    font-weight: 500;
+    font-size: 16px;
+    font-weight: 600;
+    opacity:0.90;
+    
+}
+nav ul.flex li a:hover{
+    color:var(--blue);
+    font-weight: 500;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+    opacity: 1;
+}
+header.flex{
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px;
+    margin-top: 10px;
+    color: var(--title_primary);
+    border: var(--border);
+    /* filter: blur(6px); */
+}
+header.flex button{
+    font-size: 20px;
+}
+header.flex nav{
+    background-color:var(--header_bg);
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 33px rgb(56, 51, 51);
+    margin-left: auto;
+    margin-right: auto;
+
+}
+header.flex div.pose{
+    position: fixed;
+    top: 0px; 
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color:rgba(44, 45, 49, 0.799);
+    backdrop-filter: blur(3px);
+
+}
+header.flex div.pose :last-child{
+border: none;
+}
+header.flex div.pose ul li:first-child{
+    text-align: right;
+    padding: 10px 20px 0px 0px;
+    margin: 0px;
+    border-bottom: none;
+}
+header.flex div.pose ul{
+        animation: close 0.3s 1;
+
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--zwei);
+    border-radius: 10px;
+}
+header.flex div.pose ul li{
+    margin: 15px 0px;
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+}
+header.flex div.pose ul li a{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--title_secondary);
+    opacity:0.90;
+
+}
+header.flex div.pose ul li a:hover{
+    color:var(--blue);
+    font-weight: 500;
+    font-size: 18px;
+    transition: 0.3s;
+    opacity: 1;
+    cursor: pointer;
+}
+header.flex button i.fa-x:hover{
+    font-size: 1.750rem;
+    color: rgb(236, 43, 43);
+    rotate: 180deg;
+}
+
+
+header.flex .fa-sun{
+    color: #fcf4b2;
+}
+
+@keyframes close {
+    0% {scale: 0;}
+    70% {scale: 1.1;}
+    100% {scale: 1;}
+}
+body {
+  visibility: hidden; /* اخفاء الجسم حتى يتم تطبيق الثيم */
+}
+
+body.dark, body.light {
+  visibility: visible;
+}
+
+header {
+  position: relative; /* إذا كان header ثابت في الأعلى */
+  z-index: 100;       /* أعلى من Hero */
+}
+
+.pose {
+  position: fixed;    /* يطفو فوق كل شيء */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8); /* شبه شفاف */
+  z-index: 200;       /* أعلى من header و Hero */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:800px) {
+    header.flex nav{
+        display: none;
+    }
+    
+}
+@media (min-width:800px) {
+    header.flex button.menu{
+        display: none;
+    }
+    
+}
